@@ -8,11 +8,11 @@
   </style>
   <text x="25" y="32" class="title">Most Used Languages</text>
   <g clip-path="url(#bar)">
-    <rect x="25.00" y="45" width="63.80" height="8" fill="#00ADD8"/>
-    <rect x="88.80" y="45" width="53.47" height="8" fill="#3572A5"/>
+    <rect x="25.00" y="45" width="63.81" height="8" fill="#00ADD8"/>
+    <rect x="88.81" y="45" width="53.46" height="8" fill="#3572A5"/>
     <rect x="142.27" y="45" width="47.69" height="8" fill="#355570"/>
-    <rect x="189.96" y="45" width="30.80" height="8" fill="#3178c6"/>
-    <rect x="220.76" y="45" width="24.66" height="8" fill="#b07219"/>
+    <rect x="189.95" y="45" width="30.80" height="8" fill="#3178c6"/>
+    <rect x="220.75" y="45" width="24.67" height="8" fill="#b07219"/>
     <rect x="245.42" y="45" width="10.35" height="8" fill="#000080"/>
     <rect x="255.77" y="45" width="9.87" height="8" fill="#e34c26"/>
     <rect x="265.64" y="45" width="9.36" height="8" fill="#f1e05a"/>
