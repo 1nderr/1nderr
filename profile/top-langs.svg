@@ -8,13 +8,13 @@
   </style>
   <text x="25" y="32" class="title">Most Used Languages</text>
   <g clip-path="url(#bar)">
-    <rect x="25.00" y="45" width="62.56" height="8" fill="#00ADD8"/>
-    <rect x="87.56" y="45" width="57.31" height="8" fill="#3572A5"/>
-    <rect x="144.86" y="45" width="46.75" height="8" fill="#355570"/>
-    <rect x="191.62" y="45" width="30.20" height="8" fill="#3178c6"/>
-    <rect x="221.81" y="45" width="24.18" height="8" fill="#b07219"/>
-    <rect x="245.99" y="45" width="10.15" height="8" fill="#000080"/>
-    <rect x="256.15" y="45" width="9.68" height="8" fill="#e34c26"/>
+    <rect x="25.00" y="45" width="62.52" height="8" fill="#00ADD8"/>
+    <rect x="87.52" y="45" width="57.28" height="8" fill="#3572A5"/>
+    <rect x="144.80" y="45" width="46.86" height="8" fill="#355570"/>
+    <rect x="191.66" y="45" width="30.18" height="8" fill="#3178c6"/>
+    <rect x="221.84" y="45" width="24.17" height="8" fill="#b07219"/>
+    <rect x="246.01" y="45" width="10.15" height="8" fill="#000080"/>
+    <rect x="256.16" y="45" width="9.67" height="8" fill="#e34c26"/>
     <rect x="265.83" y="45" width="9.17" height="8" fill="#f1e05a"/>
   </g>
   <clipPath id="bar"><rect x="25" y="45" width="250" height="8" rx="4"/></clipPath>
